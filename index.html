@@ -1,41 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>Disney Characters Explorer</title>
+
     <link rel="stylesheet" href="styles.css">
 </head>
 
-
-
 <body>
-    
+
     <header>
+        <!-- Main title and introductory description -->
 
-       <!-- Header section: Contains the main title and introductory description -->
+        <h1>Disney Characters Explorer</h1>
 
-    <h1>Disney Characters Explorer</h1>
+        <p>
+            Discover the magic behind Disney's most iconic characters
+        </p>
+    </header>
 
-    <p>Discover the magic behind Disney's most iconic characters</p>
+    <main>
 
-  </header>
+        <section>
 
-  <main>
+            <h2>Disney Characters</h2>
 
- <section>
+            <!-- Shows loading and error messages -->
 
-<h2>Disney Characters</h2>
+            <p id="status-message">
+                Loading characters...
+            </p>
 
-<!-- Character container: This element will be used by CSS for styling and by JavaScript to render the API data -->
+            <!-- JavaScript will insert the character cards here -->
 
-<div class="characters-list" id="characters-list"></div>
+            <div
+                class="characters-list"
+                id="characters-list"
+            ></div>
 
- </section>
+        </section>
 
-  </main>
+    </main>
 
-  <footer>Powered by Disney API</footer>
+    <footer>
+        Powered by Disney API
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
